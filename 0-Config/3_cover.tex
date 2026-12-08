@@ -31,11 +31,11 @@
 % Add more lines for other languages
 % You may use "\\" to force line breaks
 %-------------------------------------------------------------
-\nttitle(main,en){A Very Long and Impressive\\Thesis Title with a Forced Line Break}%
-\nttitle(main,pt){Um Título de Tese Longo\\e com uma Mudança de Linha Forçada}%
+\nttitle(main,en){Immersive Object Biographies:}%
+\nttitle(main,pt){Biogragias de Objetos Imersivas:}%
 
-\nttitle(sub,en){Some thoughts on the Life, the Universe,\\and Everything Else}%
-\nttitle(sub,pt){Algumas considerações sobre a Vida,\\o Universo e Tudo o Mais}%
+\nttitle(sub,en){A Virtual Reality Framework for Recontextualizing \\ and Mediating Cultural Heritage Collections}%
+\nttitle(sub,pt){Um Framework de Realidade Virtual para Recontextualizar \\ e Mediar Coleções de Herdade Cultural}%
 
 
 
@@ -56,8 +56,8 @@
 % Add more lines for other languages
 % You may use "\\" to force line breaks
 %-------------------------------------------------------------
-\ntdepartment(en){Name of the Department} % <== WITHOUT "Department of"
-\ntdepartment(pt){Nome do Departamento}   % <== SEM "Departamento de"
+\ntdepartment(en){Computer Science} % <== WITHOUT "Department of"
+\ntdepartment(pt){Informática}   % <== SEM "Departamento de"
 
 
 
@@ -78,8 +78,8 @@
 % Add more lines for other languages
 % You may use "\\" to force line breaks
 %-------------------------------------------------------------
-\ntdegreename(en){Study Program Name}          % Example: Computer Science
-\ntdegreename(pt){Nome do Programa de Estudos} % Exemplo: Engenharia Informática
+\ntdegreename(en){Masters in Computer Science}          % Example: Computer Science
+\ntdegreename(pt){Mestrado de Engenharia Informática} % Exemplo: Engenharia Informática
 
 
 
@@ -98,8 +98,8 @@
 %
 % If the degree has no specialization, comment the lies below.
 %-------------------------------------------------------------
-\ntspecialization(en){Specialization Name}         % Example: Distributed Systems
-\ntspecialization(pt){Designação da Especialidade} % Exemplo: Sistemas Distribuídos
+\ntspecialization(en){Interactive Multimodal Systems}         % Example: Distributed Systems
+\ntspecialization(pt){Sistemas Interativos Multimodais} % Exemplo: Sistemas Distribuídos
 
 
 
@@ -112,7 +112,7 @@
 % <gender>: m -> male
 %           f -> female
 %-------------------------------------------------------------
-\ntauthorname(m){John Very Longname Doe}{John Doe}
+\ntauthorname(m){José Luís Couto Soares}{José Soares}
 
 
 
@@ -151,8 +151,8 @@
 % Add more lines for other languages
 % You may use "\\" to force line breaks
 %-------------------------------------------------------------
-\ntauthordegree(en){Master/BSc in Name of Previous Degree}
-\ntauthordegree(pt){Mestrado/Licenciatura em Nome do Grau Anterior}
+\ntauthordegree(en){BSc in Science and Informatics Engineering}
+\ntauthordegree(pt){Licenciatura em Ciência e Engenharia Informática}
 
 
 
@@ -204,13 +204,11 @@
 % two branches below spell out the full bracket content literally instead.
 \ifoptionequal{/novathesis/schoolgiven}{other/huberlin}{%
   % Advisers(s)
-  \ntaddperson{adviser}(a,f){Mary Doe Adviser Name}
-    [title=Prof.\ Dr., position=Full Professor, institution=NOVA University Lisbon]
-  % Co-advisers(s)
-  \ntaddperson{adviser}(c,m){John Doe Co-Adviser Name}
+  \ntaddperson{adviser}(a,f){Teresa Romão}
     [title=Prof.\ Dr., position=Associate Professor, institution=NOVA University Lisbon]
-  \ntaddperson{adviser}(c,f){John Doe other Co-Adviser Name}
-    [title=Prof.\ Dr., position=Full Professor, institution=NOVA University Lisbon]
+  % Co-advisers(s)
+  \ntaddperson{adviser}(c,m){Fernando Birra}
+    [title=Prof.\ Dr., position=Auxiliary Professor, institution=NOVA University Lisbon]
 }{%
   % Advisers(s)
   \ntaddperson{adviser}(a,f){Mary Doe Adviser Name}
